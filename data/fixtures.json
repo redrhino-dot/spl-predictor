@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T18:42:42.093655+00:00",
+  "updated": "2026-11-28T19:30:54.302431+00:00",
   "round": "Round 15",
   "week_number": 15,
   "fixtures": [
@@ -219,7 +219,7 @@
       "status": "FT",
       "home_team": "Motherwell",
       "away_team": "Hibernian",
-      "home_score": 2,
+      "home_score": 3,
       "away_score": 0,
       "elapsed": null,
       "elapsed_extra": null
