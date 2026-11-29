@@ -3431,6 +3431,245 @@
         ],
         "Doug": []
       }
+    },
+    {
+      "window_start": "2026-11-28T15:00:00.000Z",
+      "window_end": "2026-11-29T15:00:00.000Z",
+      "label": "28 Nov–29 Nov 2026",
+      "opening_standings": [
+        {
+          "name": "Doug",
+          "points": 63
+        },
+        {
+          "name": "Graham",
+          "points": 58
+        },
+        {
+          "name": "Kris",
+          "points": 55
+        },
+        {
+          "name": "Jon",
+          "points": 40
+        }
+      ],
+      "closing_standings": [
+        {
+          "name": "Doug",
+          "points": 67
+        },
+        {
+          "name": "Graham",
+          "points": 61
+        },
+        {
+          "name": "Kris",
+          "points": 57
+        },
+        {
+          "name": "Jon",
+          "points": 46
+        }
+      ],
+      "points_breakdown": {
+        "Graham": {
+          "points": 3,
+          "notation": "Killie, Dons, Huns"
+        },
+        "Jon": {
+          "points": 6,
+          "notation": "Dons 3, Huns 3"
+        },
+        "Kris": {
+          "points": 2,
+          "notation": "Dons, Huns"
+        },
+        "Doug": {
+          "points": 4,
+          "notation": "Dons, Huns 3"
+        }
+      },
+      "results": [
+        {
+          "fixture_id": "2494494",
+          "home_team": "St Mirren",
+          "away_team": "Kilmarnock",
+          "home_score": 1,
+          "away_score": 4,
+          "assigned_gameweek": 15
+        },
+        {
+          "fixture_id": "2494495",
+          "home_team": "Aberdeen",
+          "away_team": "Dundee",
+          "home_score": 2,
+          "away_score": 0,
+          "assigned_gameweek": 15
+        },
+        {
+          "fixture_id": "2494498",
+          "home_team": "Rangers",
+          "away_team": "Falkirk",
+          "home_score": 2,
+          "away_score": 1,
+          "assigned_gameweek": 15
+        },
+        {
+          "fixture_id": "2494499",
+          "home_team": "Dundee United",
+          "away_team": "St Johnstone",
+          "home_score": 2,
+          "away_score": 7,
+          "assigned_gameweek": 15
+        },
+        {
+          "fixture_id": "2494497",
+          "home_team": "Motherwell",
+          "away_team": "Hibernian",
+          "home_score": 3,
+          "away_score": 0,
+          "assigned_gameweek": 15
+        },
+        {
+          "fixture_id": "2494496",
+          "home_team": "Heart of Midlothian",
+          "away_team": "Celtic",
+          "home_score": 3,
+          "away_score": 1,
+          "assigned_gameweek": 15
+        }
+      ],
+      "predictions": {
+        "Graham": [
+          {
+            "fixture_id": "2494494",
+            "home_score": 1,
+            "away_score": 2
+          },
+          {
+            "fixture_id": "2494495",
+            "home_score": 3,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494498",
+            "home_score": 2,
+            "away_score": 0
+          },
+          {
+            "fixture_id": "2494499",
+            "home_score": 2,
+            "away_score": 0
+          },
+          {
+            "fixture_id": "2494497",
+            "home_score": 2,
+            "away_score": 2
+          },
+          {
+            "fixture_id": "2494496",
+            "home_score": 1,
+            "away_score": 2
+          }
+        ],
+        "Jon": [
+          {
+            "fixture_id": "2494494",
+            "home_score": 1,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494495",
+            "home_score": 2,
+            "away_score": 0
+          },
+          {
+            "fixture_id": "2494498",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494499",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494497",
+            "home_score": 1,
+            "away_score": 2
+          },
+          {
+            "fixture_id": "2494496",
+            "home_score": 2,
+            "away_score": 2
+          }
+        ],
+        "Kris": [
+          {
+            "fixture_id": "2494494",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494495",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494498",
+            "home_score": 3,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494499",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494497",
+            "home_score": 1,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494496",
+            "home_score": 1,
+            "away_score": 2
+          }
+        ],
+        "Doug": [
+          {
+            "fixture_id": "2494494",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494495",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494498",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494499",
+            "home_score": 3,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494497",
+            "home_score": 1,
+            "away_score": 2
+          },
+          {
+            "fixture_id": "2494496",
+            "home_score": 1,
+            "away_score": 2
+          }
+        ]
+      }
     }
   ]
 }
