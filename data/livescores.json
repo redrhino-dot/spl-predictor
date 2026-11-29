@@ -1,84 +1,6 @@
 {
-  "updated": "2026-11-29T15:27:03.517105+00:00",
+  "updated": "2026-11-29T16:28:23.905026+00:00",
   "livescores": [
-    {
-      "id": "2494485",
-      "round": "Round 13",
-      "week_number": 13,
-      "kickoff": "2026-11-07T15:00:00Z",
-      "status": "FT",
-      "home_team": "St Johnstone",
-      "away_team": "Dundee",
-      "home_score": 2,
-      "away_score": 1,
-      "elapsed": null,
-      "elapsed_extra": null
-    },
-    {
-      "id": "2494486",
-      "round": "Round 13",
-      "week_number": 13,
-      "kickoff": "2026-11-07T15:00:00Z",
-      "status": "FT",
-      "home_team": "Dundee United",
-      "away_team": "Motherwell",
-      "home_score": 1,
-      "away_score": 1,
-      "elapsed": null,
-      "elapsed_extra": null
-    },
-    {
-      "id": "2494484",
-      "round": "Round 13",
-      "week_number": 13,
-      "kickoff": "2026-11-07T17:45:00Z",
-      "status": "FT",
-      "home_team": "Aberdeen",
-      "away_team": "Hibernian",
-      "home_score": 0,
-      "away_score": 4,
-      "elapsed": null,
-      "elapsed_extra": null
-    },
-    {
-      "id": "2494483",
-      "round": "Round 13",
-      "week_number": 13,
-      "kickoff": "2026-11-07T20:00:00Z",
-      "status": "FT",
-      "home_team": "St Mirren",
-      "away_team": "Rangers",
-      "home_score": 0,
-      "away_score": 2,
-      "elapsed": null,
-      "elapsed_extra": null
-    },
-    {
-      "id": "2494487",
-      "round": "Round 13",
-      "week_number": 13,
-      "kickoff": "2026-11-08T15:00:00Z",
-      "status": "FT",
-      "home_team": "Heart of Midlothian",
-      "away_team": "Falkirk",
-      "home_score": 2,
-      "away_score": 5,
-      "elapsed": null,
-      "elapsed_extra": null
-    },
-    {
-      "id": "2494482",
-      "round": "Round 13",
-      "week_number": 13,
-      "kickoff": "2026-11-08T16:00:00Z",
-      "status": "FT",
-      "home_team": "Celtic",
-      "away_team": "Kilmarnock",
-      "home_score": 1,
-      "away_score": 0,
-      "elapsed": null,
-      "elapsed_extra": null
-    },
     {
       "id": "2494488",
       "round": "Round 14",
@@ -230,8 +152,8 @@
       "status": "FT",
       "home_team": "Heart of Midlothian",
       "away_team": "Celtic",
-      "home_score": 0,
-      "away_score": 0,
+      "home_score": 2,
+      "away_score": 1,
       "elapsed": null,
       "elapsed_extra": null
     }
