@@ -6,8 +6,8 @@ const CONFIG = {
   "githubRepo": "spl-predictor",
   "leagueId": 179,
   "season": 2026,
-  "currentGameweek": 18,
-  "currentGwLabel": "GW18 — TBD",
+  "currentGameweek": 19,
+  "currentGwLabel": "GW19 — TBD",
   "participants": [
     "Graham",
     "Jon",
@@ -23,19 +23,19 @@ const CONFIG = {
   "openingStandings": [
     {
       "name": "Doug",
-      "points": 67
+      "points": 72
     },
     {
       "name": "Graham",
-      "points": 61
+      "points": 64
     },
     {
       "name": "Kris",
-      "points": 57
+      "points": 62
     },
     {
       "name": "Jon",
-      "points": 46
+      "points": 48
     }
   ],
   "teamAliases": {
@@ -53,8 +53,8 @@ const CONFIG = {
     "St J": "St Johnstone"
   },
   "seededPredictions": {
-    "gw": 18,
-    "submittedAt": "2026-11-29T17:10:08.111Z",
+    "gw": 19,
+    "submittedAt": "2026-12-02T23:34:08.253Z",
     "byFixture": {}
   },
   "honours": [
