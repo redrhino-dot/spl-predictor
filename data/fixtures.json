@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:13:57.618184+00:00",
+  "updated": "2026-12-02T21:18:22.609541+00:00",
   "round": "Round 17",
   "week_number": 17,
   "fixtures": [
@@ -90,7 +90,7 @@
       "home_team": "Kilmarnock",
       "away_team": "Hibernian",
       "home_score": 0,
-      "away_score": 1,
+      "away_score": 2,
       "elapsed": null,
       "elapsed_extra": null
     },
