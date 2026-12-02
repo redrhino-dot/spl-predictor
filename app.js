@@ -1662,7 +1662,7 @@ function computeWindows(fixtures) {
 
   withDates.forEach(({ fixture, date }) => {
     const dayNum = toDayNumber(date);
-    if (current === null || (dayNum - lastDay) > 1) {
+    if (current === null || (dayNum - lastDay) > 2) {
       current = { windowIndex: windows.length + 1, fixtures: [] };
       windows.push(current);
     }
