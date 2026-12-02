@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:34:34.595205+00:00",
+  "updated": "2026-12-02T23:32:42.723791+00:00",
   "round": "Round 17",
   "week_number": 17,
   "fixtures": [
@@ -142,7 +142,7 @@
       "home_team": "St Johnstone",
       "away_team": "St Mirren",
       "home_score": 1,
-      "away_score": 3,
+      "away_score": 4,
       "elapsed": null,
       "elapsed_extra": null
     },
