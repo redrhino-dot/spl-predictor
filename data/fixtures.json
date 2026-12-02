@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T21:26:57.362377+00:00",
+  "updated": "2026-12-02T21:34:34.595205+00:00",
   "round": "Round 17",
   "week_number": 17,
   "fixtures": [
@@ -89,7 +89,7 @@
       "status": "FT",
       "home_team": "Kilmarnock",
       "away_team": "Hibernian",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 2,
       "elapsed": null,
       "elapsed_extra": null
@@ -115,7 +115,7 @@
       "status": "FT",
       "home_team": "Heart of Midlothian",
       "away_team": "Aberdeen",
-      "home_score": 3,
+      "home_score": 4,
       "away_score": 1,
       "elapsed": null,
       "elapsed_extra": null
@@ -154,7 +154,7 @@
       "status": "FT",
       "home_team": "Falkirk",
       "away_team": "Motherwell",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 1,
       "elapsed": null,
       "elapsed_extra": null
