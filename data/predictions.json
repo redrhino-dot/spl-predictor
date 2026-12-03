@@ -2443,6 +2443,48 @@
           }
         ]
       }
+    },
+    "17": {
+      "predictions": {
+        "Graham": [
+          {
+            "fixture_id": "2494506",
+            "home_score": 3,
+            "away_score": 0,
+            "submitted_at": "2026-12-03T09:01:17.815Z"
+          },
+          {
+            "fixture_id": "2494507",
+            "home_score": 1,
+            "away_score": 3,
+            "submitted_at": "2026-12-03T09:01:17.815Z"
+          },
+          {
+            "fixture_id": "2494508",
+            "home_score": 0,
+            "away_score": 3,
+            "submitted_at": "2026-12-03T09:01:17.815Z"
+          },
+          {
+            "fixture_id": "2494509",
+            "home_score": 2,
+            "away_score": 0,
+            "submitted_at": "2026-12-03T09:01:17.815Z"
+          },
+          {
+            "fixture_id": "2494510",
+            "home_score": 2,
+            "away_score": 1,
+            "submitted_at": "2026-12-03T09:01:17.815Z"
+          },
+          {
+            "fixture_id": "2494511",
+            "home_score": 2,
+            "away_score": 0,
+            "submitted_at": "2026-12-03T09:01:17.815Z"
+          }
+        ]
+      }
     }
   }
 }
