@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T18:59:17.718696+00:00",
+  "updated": "2026-12-05T19:24:00.217066+00:00",
   "round": "Round 17",
   "week_number": 17,
   "fixtures": [
@@ -220,7 +220,7 @@
       "home_team": "St Mirren",
       "away_team": "Heart of Midlothian",
       "home_score": 0,
-      "away_score": 3,
+      "away_score": 5,
       "elapsed": null,
       "elapsed_extra": null
     },
