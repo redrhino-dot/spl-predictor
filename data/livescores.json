@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T11:50:14.126591+00:00",
+  "updated": "2026-12-05T15:56:51.285469+00:00",
   "livescores": [
     {
       "id": "2494494",
@@ -153,6 +153,58 @@
       "home_team": "Falkirk",
       "away_team": "Motherwell",
       "home_score": 1,
+      "away_score": 1,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494506",
+      "round": "Round 17",
+      "week_number": 17,
+      "kickoff": "2026-12-05T15:00:00Z",
+      "status": "FT",
+      "home_team": "Celtic",
+      "away_team": "St Johnstone",
+      "home_score": 0,
+      "away_score": 0,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494509",
+      "round": "Round 17",
+      "week_number": 17,
+      "kickoff": "2026-12-05T15:00:00Z",
+      "status": "FT",
+      "home_team": "Aberdeen",
+      "away_team": "Dundee United",
+      "home_score": 1,
+      "away_score": 0,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494510",
+      "round": "Round 17",
+      "week_number": 17,
+      "kickoff": "2026-12-05T15:00:00Z",
+      "status": "FT",
+      "home_team": "Dundee",
+      "away_team": "Falkirk",
+      "home_score": 0,
+      "away_score": 0,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494511",
+      "round": "Round 17",
+      "week_number": 17,
+      "kickoff": "2026-12-05T15:00:00Z",
+      "status": "FT",
+      "home_team": "Motherwell",
+      "away_team": "Kilmarnock",
+      "home_score": 0,
       "away_score": 1,
       "elapsed": null,
       "elapsed_extra": null
