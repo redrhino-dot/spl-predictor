@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:24:00.217066+00:00",
+  "updated": "2026-12-07T20:01:28.820797+00:00",
   "round": "Round 17",
   "week_number": 17,
   "fixtures": [
@@ -229,7 +229,7 @@
       "round": "Round 17",
       "week_number": 17,
       "kickoff": "2026-12-07T20:00:00Z",
-      "status": "NS",
+      "status": "LIVE",
       "home_team": "Hibernian",
       "away_team": "Rangers",
       "home_score": null,

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T19:24:00.217066+00:00",
+  "updated": "2026-12-07T20:01:28.820797+00:00",
   "livescores": [
     {
       "id": "2494494",
@@ -219,6 +219,19 @@
       "away_team": "Heart of Midlothian",
       "home_score": 0,
       "away_score": 5,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494507",
+      "round": "Round 17",
+      "week_number": 17,
+      "kickoff": "2026-12-07T20:00:00Z",
+      "status": "LIVE",
+      "home_team": "Hibernian",
+      "away_team": "Rangers",
+      "home_score": null,
+      "away_score": null,
       "elapsed": null,
       "elapsed_extra": null
     }
