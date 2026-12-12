@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:45:17.032Z",
+  "updated": "2026-12-12T11:48:29.114027+00:00",
   "livescores": [
     {
       "id": "2494500",
@@ -12,8 +12,7 @@
       "home_score": 1,
       "away_score": 2,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 16
+      "elapsed_extra": null
     },
     {
       "id": "2494501",
@@ -26,8 +25,7 @@
       "home_score": 1,
       "away_score": 3,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 16
+      "elapsed_extra": null
     },
     {
       "id": "2494502",
@@ -40,8 +38,7 @@
       "home_score": 4,
       "away_score": 1,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 16
+      "elapsed_extra": null
     },
     {
       "id": "2494503",
@@ -54,8 +51,7 @@
       "home_score": 3,
       "away_score": 0,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 16
+      "elapsed_extra": null
     },
     {
       "id": "2494504",
@@ -68,8 +64,7 @@
       "home_score": 1,
       "away_score": 4,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 16
+      "elapsed_extra": null
     },
     {
       "id": "2494505",
@@ -82,8 +77,7 @@
       "home_score": 1,
       "away_score": 1,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 16
+      "elapsed_extra": null
     },
     {
       "id": "2494506",
@@ -96,8 +90,7 @@
       "home_score": 5,
       "away_score": 1,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 17
+      "elapsed_extra": null
     },
     {
       "id": "2494509",
@@ -110,8 +103,7 @@
       "home_score": 1,
       "away_score": 2,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 17
+      "elapsed_extra": null
     },
     {
       "id": "2494510",
@@ -124,8 +116,7 @@
       "home_score": 1,
       "away_score": 0,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 17
+      "elapsed_extra": null
     },
     {
       "id": "2494511",
@@ -138,8 +129,7 @@
       "home_score": 0,
       "away_score": 1,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 17
+      "elapsed_extra": null
     },
     {
       "id": "2494508",
@@ -152,8 +142,7 @@
       "home_score": 0,
       "away_score": 5,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 17
+      "elapsed_extra": null
     },
     {
       "id": "2494507",
@@ -166,8 +155,7 @@
       "home_score": 1,
       "away_score": 2,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 17
+      "elapsed_extra": null
     },
     {
       "id": "2494515",
@@ -180,8 +168,7 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 18
+      "elapsed_extra": null
     },
     {
       "id": "2494512",
@@ -194,9 +181,7 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null,
-      "assigned_gameweek": 18
+      "elapsed_extra": null
     }
-  ],
-  "last_updated_by": "Kris"
+  ]
 }
