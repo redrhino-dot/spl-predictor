@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:48:29.114027+00:00",
+  "updated": "2026-12-12T15:26:53.306640+00:00",
   "livescores": [
     {
       "id": "2494500",
@@ -154,6 +154,45 @@
       "away_team": "Rangers",
       "home_score": 1,
       "away_score": 2,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494513",
+      "round": "Round 18",
+      "week_number": 18,
+      "kickoff": "2026-12-12T15:00:00Z",
+      "status": "FT",
+      "home_team": "Kilmarnock",
+      "away_team": "Dundee",
+      "home_score": 0,
+      "away_score": 0,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494516",
+      "round": "Round 18",
+      "week_number": 18,
+      "kickoff": "2026-12-12T15:00:00Z",
+      "status": "FT",
+      "home_team": "Dundee United",
+      "away_team": "St Mirren",
+      "home_score": 0,
+      "away_score": 0,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494517",
+      "round": "Round 18",
+      "week_number": 18,
+      "kickoff": "2026-12-12T15:00:00Z",
+      "status": "FT",
+      "home_team": "Falkirk",
+      "away_team": "Aberdeen",
+      "home_score": 0,
+      "away_score": 0,
       "elapsed": null,
       "elapsed_extra": null
     },
