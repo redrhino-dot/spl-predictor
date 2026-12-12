@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T11:26:23.949981+00:00",
+  "updated": "2026-12-12T11:45:17.032Z",
   "round": "Round 18",
   "week_number": 18,
   "fixtures": [
@@ -14,7 +14,8 @@
       "home_score": 1,
       "away_score": 2,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 16
     },
     {
       "id": "2494501",
@@ -27,7 +28,8 @@
       "home_score": 1,
       "away_score": 3,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 16
     },
     {
       "id": "2494502",
@@ -40,7 +42,8 @@
       "home_score": 4,
       "away_score": 1,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 16
     },
     {
       "id": "2494503",
@@ -53,7 +56,8 @@
       "home_score": 3,
       "away_score": 0,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 16
     },
     {
       "id": "2494504",
@@ -66,7 +70,8 @@
       "home_score": 1,
       "away_score": 4,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 16
     },
     {
       "id": "2494505",
@@ -79,7 +84,8 @@
       "home_score": 1,
       "away_score": 1,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 16
     },
     {
       "id": "2494506",
@@ -92,7 +98,8 @@
       "home_score": 5,
       "away_score": 1,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 17
     },
     {
       "id": "2494509",
@@ -105,7 +112,8 @@
       "home_score": 1,
       "away_score": 2,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 17
     },
     {
       "id": "2494510",
@@ -118,7 +126,8 @@
       "home_score": 1,
       "away_score": 0,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 17
     },
     {
       "id": "2494511",
@@ -131,7 +140,8 @@
       "home_score": 0,
       "away_score": 1,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 17
     },
     {
       "id": "2494508",
@@ -144,7 +154,8 @@
       "home_score": 0,
       "away_score": 5,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 17
     },
     {
       "id": "2494507",
@@ -157,7 +168,8 @@
       "home_score": 1,
       "away_score": 2,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 17
     },
     {
       "id": "2494513",
@@ -170,7 +182,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 18
     },
     {
       "id": "2494516",
@@ -183,7 +196,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 18
     },
     {
       "id": "2494517",
@@ -196,33 +210,36 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 18
     },
     {
       "id": "2494515",
       "round": "Round 18",
       "week_number": 18,
       "kickoff": "2026-12-13T12:00:00Z",
-      "status": "NS",
+      "status": "PPD",
       "home_team": "St Johnstone",
       "away_team": "Rangers",
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 18
     },
     {
       "id": "2494512",
       "round": "Round 18",
       "week_number": 18,
       "kickoff": "2026-12-13T15:00:00Z",
-      "status": "NS",
+      "status": "PPD",
       "home_team": "Celtic",
       "away_team": "Hibernian",
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 18
     },
     {
       "id": "2494514",
@@ -235,7 +252,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 18
     },
     {
       "id": "2494518",
@@ -248,7 +266,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 19
     },
     {
       "id": "2494519",
@@ -261,7 +280,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 19
     },
     {
       "id": "2494521",
@@ -274,7 +294,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 19
     },
     {
       "id": "2494523",
@@ -287,7 +308,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 19
     },
     {
       "id": "2494520",
@@ -300,7 +322,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 19
     },
     {
       "id": "2494522",
@@ -313,7 +336,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 19
     },
     {
       "id": "2494524",
@@ -326,7 +350,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 20
     },
     {
       "id": "2494526",
@@ -339,7 +364,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 20
     },
     {
       "id": "2494528",
@@ -352,7 +378,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 20
     },
     {
       "id": "2494529",
@@ -365,7 +392,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 20
     },
     {
       "id": "2494525",
@@ -378,7 +406,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 20
     },
     {
       "id": "2494527",
@@ -391,7 +420,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 20
     },
     {
       "id": "2494530",
@@ -404,7 +434,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 21
     },
     {
       "id": "2494531",
@@ -417,7 +448,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 21
     },
     {
       "id": "2494532",
@@ -430,7 +462,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 21
     },
     {
       "id": "2494533",
@@ -443,7 +476,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 21
     },
     {
       "id": "2494534",
@@ -456,7 +490,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 21
     },
     {
       "id": "2494535",
@@ -469,7 +504,8 @@
       "home_score": null,
       "away_score": null,
       "elapsed": null,
-      "elapsed_extra": null
+      "elapsed_extra": null,
+      "assigned_gameweek": 21
     }
   ]
 }
