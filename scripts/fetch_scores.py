@@ -221,6 +221,15 @@ seen_keys = set()
 for key, new_fx in new_map.items():
     existing_fx = existing_map.get(key)
     if existing_fx:
+        if (
+            existing_fx.get('status') == 'PPD'
+            and new_fx['status'] in ('NS', 'LIVE')
+            and new_fx['home_score'] is None
+            and new_fx['away_score'] is None
+            and new_fx['kickoff'] == existing_fx.get('kickoff')
+        ):
+            new_fx['status'] = 'PPD'
+
         new_rank = STATUS_RANK.get(new_fx['status'], 0)
         existing_rank = STATUS_RANK.get(existing_fx.get('status'), 0)
         if existing_rank > new_rank:
