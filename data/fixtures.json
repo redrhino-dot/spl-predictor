@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T23:54:34.300512+00:00",
+  "updated": "2026-12-12T11:26:23.949981+00:00",
   "round": "Round 18",
   "week_number": 18,
   "fixtures": [
@@ -203,7 +203,7 @@
       "round": "Round 18",
       "week_number": 18,
       "kickoff": "2026-12-13T12:00:00Z",
-      "status": "PPD",
+      "status": "NS",
       "home_team": "St Johnstone",
       "away_team": "Rangers",
       "home_score": null,
@@ -216,7 +216,7 @@
       "round": "Round 18",
       "week_number": 18,
       "kickoff": "2026-12-13T15:00:00Z",
-      "status": "PPD",
+      "status": "NS",
       "home_team": "Celtic",
       "away_team": "Hibernian",
       "home_score": null,
