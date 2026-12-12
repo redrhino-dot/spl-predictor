@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:26:53.306640+00:00",
+  "updated": "2026-12-12T15:40:45.322998+00:00",
   "round": "Round 18",
   "week_number": 18,
   "fixtures": [
@@ -168,7 +168,7 @@
       "home_team": "Kilmarnock",
       "away_team": "Dundee",
       "home_score": 0,
-      "away_score": 0,
+      "away_score": 1,
       "elapsed": null,
       "elapsed_extra": null
     },
