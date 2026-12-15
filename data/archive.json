@@ -4148,6 +4148,189 @@
           }
         ]
       }
+    },
+    {
+      "window_start": "2026-12-12T15:00:00.000Z",
+      "window_end": "2026-12-13T15:00:00.000Z",
+      "label": "12 Dec–13 Dec 2026",
+      "opening_standings": [
+        {
+          "name": "Doug",
+          "points": 77
+        },
+        {
+          "name": "Graham",
+          "points": 68
+        },
+        {
+          "name": "Kris",
+          "points": 65
+        },
+        {
+          "name": "Jon",
+          "points": 52
+        }
+      ],
+      "closing_standings": [
+        {
+          "name": "Doug",
+          "points": 78
+        },
+        {
+          "name": "Graham",
+          "points": 71
+        },
+        {
+          "name": "Kris",
+          "points": 67
+        },
+        {
+          "name": "Jon",
+          "points": 54
+        }
+      ],
+      "points_breakdown": {
+        "Graham": {
+          "points": 3,
+          "notation": "Killie, Falkirk/Dons, Hearts"
+        },
+        "Jon": {
+          "points": 2,
+          "notation": "Falkirk/Dons, Hearts"
+        },
+        "Kris": {
+          "points": 2,
+          "notation": "Killie, Hearts"
+        },
+        "Doug": {
+          "points": 1,
+          "notation": "Hearts"
+        }
+      },
+      "results": [
+        {
+          "fixture_id": "2494513",
+          "home_team": "Kilmarnock",
+          "away_team": "Dundee",
+          "home_score": 3,
+          "away_score": 1,
+          "assigned_gameweek": 18
+        },
+        {
+          "fixture_id": "2494516",
+          "home_team": "Dundee United",
+          "away_team": "St Mirren",
+          "home_score": 0,
+          "away_score": 2,
+          "assigned_gameweek": 18
+        },
+        {
+          "fixture_id": "2494517",
+          "home_team": "Falkirk",
+          "away_team": "Aberdeen",
+          "home_score": 0,
+          "away_score": 0,
+          "assigned_gameweek": 18
+        },
+        {
+          "fixture_id": "2494514",
+          "home_team": "Heart of Midlothian",
+          "away_team": "Motherwell",
+          "home_score": 3,
+          "away_score": 0,
+          "assigned_gameweek": 18
+        }
+      ],
+      "predictions": {
+        "Graham": [
+          {
+            "fixture_id": "2494513",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494516",
+            "home_score": 2,
+            "away_score": 0
+          },
+          {
+            "fixture_id": "2494517",
+            "home_score": 2,
+            "away_score": 2
+          },
+          {
+            "fixture_id": "2494514",
+            "home_score": 4,
+            "away_score": 0
+          }
+        ],
+        "Jon": [
+          {
+            "fixture_id": "2494513",
+            "home_score": 1,
+            "away_score": 2
+          },
+          {
+            "fixture_id": "2494516",
+            "home_score": 3,
+            "away_score": 0
+          },
+          {
+            "fixture_id": "2494517",
+            "home_score": 1,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494514",
+            "home_score": 4,
+            "away_score": 0
+          }
+        ],
+        "Kris": [
+          {
+            "fixture_id": "2494513",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494516",
+            "home_score": 2,
+            "away_score": 0
+          },
+          {
+            "fixture_id": "2494517",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494514",
+            "home_score": 3,
+            "away_score": 1
+          }
+        ],
+        "Doug": [
+          {
+            "fixture_id": "2494513",
+            "home_score": 1,
+            "away_score": 2
+          },
+          {
+            "fixture_id": "2494516",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494517",
+            "home_score": 2,
+            "away_score": 1
+          },
+          {
+            "fixture_id": "2494514",
+            "home_score": 4,
+            "away_score": 1
+          }
+        ]
+      }
     }
   ]
 }
