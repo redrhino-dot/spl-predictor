@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:27:50.327455+00:00",
+  "updated": "2026-12-19T16:32:00.586209+00:00",
   "livescores": [
     {
       "id": "2494500",
@@ -231,7 +231,7 @@
       "home_team": "St Mirren",
       "away_team": "Falkirk",
       "home_score": 2,
-      "away_score": 1,
+      "away_score": 2,
       "elapsed": null,
       "elapsed_extra": null
     },
