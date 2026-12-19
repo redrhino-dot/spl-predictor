@@ -6,9 +6,9 @@
    ============================================================ */
 
 const PLAYER_COLORS = {
-  Graham: '#4ade80',
+  Graham: '#ef4444',
   Jon:    '#60a5fa',
-  Kris:   '#f472b6',
+  Kris:   '#4ade80',
   Doug:   '#fb923c',
 };
 
