@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T16:15:52.634139+00:00",
+  "updated": "2026-12-19T16:26:41.639810+00:00",
   "round": "Round 18",
   "week_number": 18,
   "fixtures": [
@@ -233,7 +233,7 @@
       "home_team": "St Mirren",
       "away_team": "Falkirk",
       "home_score": 2,
-      "away_score": 0,
+      "away_score": 1,
       "elapsed": null,
       "elapsed_extra": null
     },
@@ -245,7 +245,7 @@
       "status": "FT",
       "home_team": "Motherwell",
       "away_team": "Dundee",
-      "home_score": 1,
+      "home_score": 2,
       "away_score": 0,
       "elapsed": null,
       "elapsed_extra": null
@@ -258,7 +258,7 @@
       "status": "FT",
       "home_team": "Dundee United",
       "away_team": "Kilmarnock",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 0,
       "elapsed": null,
       "elapsed_extra": null
