@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T13:21:23.982196+00:00",
+  "updated": "2026-12-20T14:20:52.818460+00:00",
   "livescores": [
     {
       "id": "2494500",
@@ -270,7 +270,7 @@
       "home_team": "Aberdeen",
       "away_team": "Celtic",
       "home_score": 0,
-      "away_score": 2,
+      "away_score": 3,
       "elapsed": null,
       "elapsed_extra": null
     }
