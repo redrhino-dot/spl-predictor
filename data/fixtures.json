@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:20:29.509132+00:00",
+  "updated": "2026-12-26T19:25:52.847751+00:00",
   "round": "Round 18",
   "week_number": 18,
   "fixtures": [
@@ -349,7 +349,7 @@
       "status": "FT",
       "home_team": "Kilmarnock",
       "away_team": "Rangers",
-      "home_score": 0,
+      "home_score": 1,
       "away_score": 4,
       "elapsed": null,
       "elapsed_extra": null
