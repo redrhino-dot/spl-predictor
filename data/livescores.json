@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T17:43:30.634512+00:00",
+  "updated": "2026-12-26T19:20:29.509132+00:00",
   "livescores": [
     {
       "id": "2494500",
@@ -336,6 +336,19 @@
       "away_team": "Dundee United",
       "home_score": 0,
       "away_score": 1,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494525",
+      "round": "Round 20",
+      "week_number": 20,
+      "kickoff": "2026-12-26T17:45:00Z",
+      "status": "FT",
+      "home_team": "Kilmarnock",
+      "away_team": "Rangers",
+      "home_score": 0,
+      "away_score": 4,
       "elapsed": null,
       "elapsed_extra": null
     }
