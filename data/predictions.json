@@ -3033,6 +3033,44 @@
             "away_score": 1,
             "submitted_at": "2026-12-26T01:18:23.664Z"
           }
+        ],
+        "Doug": [
+          {
+            "fixture_id": "2494524",
+            "home_score": 4,
+            "away_score": 1,
+            "submitted_at": "2026-12-26T14:52:36.624Z"
+          },
+          {
+            "fixture_id": "2494525",
+            "home_score": 0,
+            "away_score": 3,
+            "submitted_at": "2026-12-26T14:52:36.624Z"
+          },
+          {
+            "fixture_id": "2494526",
+            "home_score": 1,
+            "away_score": 2,
+            "submitted_at": "2026-12-26T14:52:36.624Z"
+          },
+          {
+            "fixture_id": "2494527",
+            "home_score": 2,
+            "away_score": 1,
+            "submitted_at": "2026-12-26T14:52:36.624Z"
+          },
+          {
+            "fixture_id": "2494528",
+            "home_score": 2,
+            "away_score": 1,
+            "submitted_at": "2026-12-26T14:52:36.624Z"
+          },
+          {
+            "fixture_id": "2494529",
+            "home_score": 2,
+            "away_score": 1,
+            "submitted_at": "2026-12-26T14:52:36.624Z"
+          }
         ]
       }
     }
