@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T19:31:42.327340+00:00",
+  "updated": "2026-12-27T13:47:04.516074+00:00",
   "round": "Round 18",
   "week_number": 18,
   "fixtures": [
@@ -359,11 +359,11 @@
       "round": "Round 20",
       "week_number": 20,
       "kickoff": "2026-12-27T12:00:00Z",
-      "status": "NS",
+      "status": "FT",
       "home_team": "Heart of Midlothian",
       "away_team": "Hibernian",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 1,
+      "away_score": 0,
       "elapsed": null,
       "elapsed_extra": null
     },
