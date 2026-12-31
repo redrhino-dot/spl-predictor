@@ -15,6 +15,9 @@ WINDOW_POST_MINS = 120
 ROUND_LOOKBACK  = 2
 ROUND_LOOKAHEAD = 3
 
+FT_ST = {'FT', 'AET', 'PEN'}
+EXTRA_ROUNDS = {12}  # Dundee Utd v Hearts, rescheduled to 12 Jan 2027
+
 def load_archived_fixture_ids(path='data/archive.json'):
     try:
         with open(path) as fh:
@@ -165,9 +168,16 @@ def is_live_window(fixtures):
 
 
 def determine_focus_round(existing_fixtures):
+    done = [
+        f['week_number'] for f in existing_fixtures
+        if f.get('week_number') is not None and f.get('status') in FT_ST
+    ]
+    cutoff = (max(done) - ROUND_LOOKBACK) if done else 0
     incomplete_rounds = [
         f['week_number'] for f in existing_fixtures
-        if f.get('week_number') is not None and f.get('status') not in DONE_ST
+        if f.get('week_number') is not None
+        and f.get('status') not in DONE_ST
+        and f['week_number'] >= cutoff
     ]
     if incomplete_rounds:
         return min(incomplete_rounds)
@@ -187,6 +197,13 @@ if os.path.exists(existing_path):
 
 focus_round = determine_focus_round(existing_fixtures)
 round_range = list(range(max(1, focus_round - ROUND_LOOKBACK), focus_round + ROUND_LOOKAHEAD + 1))
+carryover_rounds = {
+    f['week_number'] for f in existing_fixtures
+    if f.get('week_number') is not None
+    and f.get('status') not in FT_ST
+    and f['week_number'] < focus_round - ROUND_LOOKBACK
+}
+round_range = sorted(set(round_range) | carryover_rounds | EXTRA_ROUNDS)
 print(f'Focus round: {focus_round}. Fetching rounds {round_range} for season {season}...')
 
 all_new_fixtures = []
