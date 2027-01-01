@@ -3313,6 +3313,44 @@
             "away_score": 1,
             "submitted_at": "2026-12-31T13:17:08.545Z"
           }
+        ],
+        "Kris": [
+          {
+            "fixture_id": "2494536",
+            "home_score": 1,
+            "away_score": 1,
+            "submitted_at": "2027-01-01T11:47:54.799Z"
+          },
+          {
+            "fixture_id": "2494537",
+            "home_score": 1,
+            "away_score": 1,
+            "submitted_at": "2027-01-01T11:47:54.799Z"
+          },
+          {
+            "fixture_id": "2494538",
+            "home_score": 2,
+            "away_score": 1,
+            "submitted_at": "2027-01-01T11:47:54.799Z"
+          },
+          {
+            "fixture_id": "2494539",
+            "home_score": 2,
+            "away_score": 1,
+            "submitted_at": "2027-01-01T11:47:54.799Z"
+          },
+          {
+            "fixture_id": "2494540",
+            "home_score": 2,
+            "away_score": 2,
+            "submitted_at": "2027-01-01T11:47:54.799Z"
+          },
+          {
+            "fixture_id": "2494541",
+            "home_score": 1,
+            "away_score": 2,
+            "submitted_at": "2027-01-01T11:47:54.799Z"
+          }
         ]
       }
     }
