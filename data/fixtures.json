@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T09:35:24.143860+00:00",
+  "updated": "2027-01-02T14:26:14.803075+00:00",
   "round": "Round 22",
   "week_number": 22,
   "fixtures": [
@@ -281,11 +281,11 @@
       "round": "Round 22",
       "week_number": 22,
       "kickoff": "2027-01-02T12:30:00Z",
-      "status": "NS",
+      "status": "FT",
       "home_team": "Dundee",
       "away_team": "Dundee United",
-      "home_score": null,
-      "away_score": null,
+      "home_score": 2,
+      "away_score": 2,
       "elapsed": null,
       "elapsed_extra": null
     },
