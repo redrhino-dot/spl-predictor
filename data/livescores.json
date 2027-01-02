@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-02T14:26:14.803075+00:00",
+  "updated": "2027-01-02T16:11:30.306430+00:00",
   "livescores": [
     {
       "id": "2494477",
@@ -284,6 +284,45 @@
       "away_team": "Dundee United",
       "home_score": 2,
       "away_score": 2,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494538",
+      "round": "Round 22",
+      "week_number": 22,
+      "kickoff": "2027-01-02T15:00:00Z",
+      "status": "FT",
+      "home_team": "Heart of Midlothian",
+      "away_team": "Kilmarnock",
+      "home_score": 1,
+      "away_score": 0,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494539",
+      "round": "Round 22",
+      "week_number": 22,
+      "kickoff": "2027-01-02T15:00:00Z",
+      "status": "FT",
+      "home_team": "Motherwell",
+      "away_team": "St Johnstone",
+      "home_score": 1,
+      "away_score": 0,
+      "elapsed": null,
+      "elapsed_extra": null
+    },
+    {
+      "id": "2494541",
+      "round": "Round 22",
+      "week_number": 22,
+      "kickoff": "2027-01-02T15:00:00Z",
+      "status": "FT",
+      "home_team": "Falkirk",
+      "away_team": "Hibernian",
+      "home_score": 0,
+      "away_score": 1,
       "elapsed": null,
       "elapsed_extra": null
     }
